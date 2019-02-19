@@ -6,7 +6,10 @@
 The purpose of this lab was to learn how to use op amps. We used these op amps to construct basic amplifier and signal conditioning circuits. We also discovered the limitations of these devices. 
 
 # Materials
-
+* op amp
+* resistors 
+* breadboard 
+* capacitors
 
 # Assembly Procedure 
 1. Construct the unity gain inverting op amp shown below. Collect Vo vs. Vi data for 8 various points as you swing the output from 0V through the saturation point. 
