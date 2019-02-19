@@ -33,4 +33,20 @@ The purpose of this lab was to learn how to use op amps. We used these op amps t
 
 # Results 
 
+Part 1
+
+![](http://i350.photobucket.com/albums/q405/kkr244/lab%204%20part%201%20graph_zpslnc3graz.jpg)
+
+
+Part 2
+
+![](http://i350.photobucket.com/albums/q405/kkr244/lab%204%20part%202_zps5lcacnm8.jpg)
+
+Part 3
+
+A few data points were collected, but it was decided not to gather the rest because the instructions on how to collect the data from the running circuit were wrong. 
+
+This explanation pertains to parts 1, 2, and 3. 
+ 
+
 # Discussion 
