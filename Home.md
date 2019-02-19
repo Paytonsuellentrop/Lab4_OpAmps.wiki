@@ -30,6 +30,12 @@ The purpose of this lab was to learn how to use op amps. We used these op amps t
 6. Repeat step 5 on a differentiating op amp configuration.
 
 # Test Procedure 
+1. Measure the theoretical values of the resistors in circuit 1 with the Digital Multimeter, DMM.
+2. Measure 8 different data points for Vo and Vi for circuit 1 with the DMM by turning the potentiometer. 
+3. Measure the theoretical values of all the resistors in circuit 2 with the DMM. 
+4. Measure 8 different data points for Vo and Vi for circuit 2 with the DMM by turning the potentiometer. 
+5. Measure the theoretical values for the resistors in circuit 3 with the DMM. 
+6. Measure 8 different data points for Vo and Vi for circuit 3 with the DMM by rotating the potentiometer 8 different times. 
 
 # Results 
 
@@ -50,3 +56,7 @@ This explanation pertains to parts 1, 2, and 3.
  
 
 # Discussion 
+It is hard to compare the performance of each amplifier circuit to the expected theoretical performance because our data for each part was completely wrong. The incorrectness of our data and issues we had within the lab were discussed and noted by the TA. With that being said, the performance of each amplifier did not occur as it should. The part 2 data was the most accurate out of all of the data and for that the expected theoretical performance was similar to the performance of the amplifier. 
+The limits of the op amp circuits would be controlled by the maximum and minimum values of the resistors in the circuit with respect to the maximum closed loop gain. 
+When examining the voltage follower that was set up by the TA, the frequency limit for the LM741 op amp is 20,000Hz. The op amps were not symmetric as in the positive voltage performance was not equal to the negative voltage performance. In fact, the output could not keep up with the input values. 
+For the integrating operational amplifier and the differentiating operational amplifier, we were able to see the setup through the TA's setup in lab. The two different amplifiers did perform the expected mathematical operations as we figured that they would based on the names. For the differentiating amplifier, taking the derivative for the input produced the output. The opposite case was seen with the integrating op amp where when integration was performed on the output, the result was the input. Based on previous knowledge from calculus, integration and differentiation are opposite functions of one another and this idea was seen in a practical setting for these specific circuits with the two different amplifiers. 
