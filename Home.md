@@ -10,6 +10,7 @@ The purpose of this lab was to learn how to use op amps. We used these op amps t
 * resistors 
 * breadboard 
 * capacitors
+* DC power supply 
 
 # Assembly Procedure 
 1. Construct the unity gain inverting op amp shown below. Collect Vo vs. Vi data for 8 various points as you swing the output from 0V through the saturation point. 
